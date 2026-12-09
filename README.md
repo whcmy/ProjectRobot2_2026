@@ -19,7 +19,33 @@ Semester 5 Internet of Things project · Nanjing University of Information Scien
 
 ## Hardware and source
 
-The K210 handles camera frames, session enrolment, recognition and hashing. It sends a compact message over the vehicle’s 115200-baud UART. The micro:bit parses the message and drives the LED matrix. The recorded hash status is shown on the K210 screen.
+The K210 handles camera frames, session enrolment, recognition and hashing. After three consecutive matches to the same slot, it hashes a 32 × 32 grayscale crop. The micro:bit receives the chosen slot and the hash status over the vehicle’s 115200-baud UART.
+
+```mermaid
+flowchart LR
+    camera["K210 camera"] --> match["Match an enrolled face"]
+    match -->|Three consecutive matches| digest["Compute SHA-256"]
+    digest --> lcd["K210 screen: hash status"]
+    digest -->|Slot and status over UART| board["micro:bit"]
+    board --> matrix["LED matrix: digit 1, 2 or 3"]
+```
+
+### Button controls
+
+K1 enrols a face on the camera. A and B are on the micro:bit and control what the matrix displays.
+
+```mermaid
+stateDiagram-v2
+    direction LR
+    [*] --> Vision
+    Vision --> One: A
+    One --> Two: A
+    Two --> Three: A
+    Three --> One: A
+    One --> Vision: B
+    Two --> Vision: B
+    Three --> Vision: B
+```
 
 | File | Purpose |
 | --- | --- |
