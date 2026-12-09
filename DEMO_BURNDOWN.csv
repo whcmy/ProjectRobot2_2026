@@ -1,0 +1,6 @@
+Checkpoint,Milestone,Reference remaining,Verified remaining,Evidence
+0,Scope baseline,4,4,Four required demo outcomes in the assignment
+1,Robot assembled,3,3,Powered chassis with live K210 camera feed
+2,LED digits verified,2,2,Operator verified upright 1 2 and 3 on the assembled car
+3,Face recognition recorded,1,1,Enrolled participants matched to their distinct display numbers
+4,Hashing confirmed,0,0,K210 reported SHA-256 OK for a live match
