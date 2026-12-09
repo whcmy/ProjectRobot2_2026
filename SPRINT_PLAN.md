@@ -10,4 +10,6 @@ The planned timebox is three working days per sprint. Each sprint has four accep
 
 The accompanying CSV records planned remaining tasks and the Sprint 1 opening count. Record the actual remaining count at each checkpoint and cite a commit, test record or demo for any decrease. Future actual values stay blank until observed.
 
+The [demo burndown](DEMO_BURNDOWN.csv) records the release-level progress of the four assignment outcomes. Its horizontal axis is the ordered acceptance checkpoint. The straight reference line represents one outcome per checkpoint. The observed step changes come from the physical verification record. The sprint worksheet and the release-level series use different units.
+
 For the technical report, retain the branch and commit history alongside the command transcript. Record each team member's actual work and preserve the role branches after the final merge.
