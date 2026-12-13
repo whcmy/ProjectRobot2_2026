@@ -10,6 +10,9 @@ Semester 5 Internet of Things project · Nanjing University of Information Scien
 
 ## Physical demonstrations
 
+[Watch the presentation on Bilibili](https://www.bilibili.com/video/BV1aBCyzTE3t/) · 5 min 03 s
+[Demo chapters and results](PRODUCT_BACKLOG.md) · [Excel burndown](Scrum%20Burndown.xlsx) · [USB output](microbit-bench-result.txt)
+
 | Demo | What to watch for |
 | --- | --- |
 | Build the robot | The assembled chassis powers the micro:bit and K210, and the K210 screen shows the live camera view. |
