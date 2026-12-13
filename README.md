@@ -11,6 +11,7 @@ Semester 5 Internet of Things project · Nanjing University of Information Scien
 ## Physical demonstrations
 
 [Watch the presentation on Bilibili](https://www.bilibili.com/video/BV1aBCyzTE3t/) · 5 min 03 s
+
 [Demo chapters and results](PRODUCT_BACKLOG.md) · [Excel burndown](Scrum%20Burndown.xlsx) · [USB output](microbit-bench-result.txt)
 
 | Demo | What to watch for |
@@ -63,7 +64,7 @@ stateDiagram-v2
 | Role | Branch | Deliverable |
 | --- | --- | --- |
 | Product Owner | [`product-owner`](https://github.com/whcmy/ProjectRobot2_2026/tree/product-owner) | [Product backlog](PRODUCT_BACKLOG.md) |
-| Scrum Master | [`scrum-master`](https://github.com/whcmy/ProjectRobot2_2026/tree/scrum-master) | [Sprint plan](SPRINT_PLAN.md) and [demo burndown data](DEMO_BURNDOWN.csv) |
+| Scrum Master | [`scrum-master`](https://github.com/whcmy/ProjectRobot2_2026/tree/scrum-master) | [Sprint plan](SPRINT_PLAN.md) and [six-task burndown data](burndown.csv) |
 | Developer | [`developer`](https://github.com/whcmy/ProjectRobot2_2026/tree/developer) | Vehicle code, setup instructions and verification record |
 
 `main` integrates the three role branches. The branches remain available for inspection.
