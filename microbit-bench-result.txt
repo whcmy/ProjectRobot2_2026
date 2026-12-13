@@ -1,0 +1,8 @@
+Physical board USB bench verification. K210 packets were sent by the PC for this hardware-only stage.
+micro:bit COM4: TINYBIT READY
+TINYBIT DIGIT 1 | HASH OK
+TINYBIT DIGIT 2 | HASH OK
+TINYBIT DIGIT 3 | HASH OK
+TINYBIT CLEAR | NO MATCH
+TINYBIT DIGIT 3 | HASH OK
+TINYBIT CLEAR | LINK IDLE

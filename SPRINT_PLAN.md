@@ -38,4 +38,15 @@ Excel holds the task register and remaining-work curves. GitHub preserves each r
 - Hash the accepted face crop on the K210.
 
 ## Burndown Chart Excel
-[Open the workbook](Scrum%20Burndown.xlsx) or [inspect the source table](burndown.csv). The workbook includes a project view, three sprint views and a dated task register. Planned dates follow the assignment's seven-day schedule. Actual remaining is reconstructed from the dated repository, vehicle and demo evidence. December 2 is the opening planning baseline. The six tasks are distinct from the four release-level demo outcomes.
+
+[Open the workbook](Scrum%20Burndown.xlsx) · [Daily balances](burndown.csv) · [Four demonstration checkpoints](DEMO_BURNDOWN.csv)
+
+The project view tracks six tasks across three sprints. In each chart, the red line gives the planned balance and the green line gives the actual balance. Excel counts tasks whose finish date falls after the date on the horizontal axis. The Task register supplies both dates for every row.
+
+| Review | Engineering decision | Evidence |
+| --- | --- | --- |
+| 1 · Display | Use known inputs to check the board and controls before connecting the camera. | [USB responses](microbit-bench-result.txt) and [button check](demo2-buttons-evidence.txt) |
+| 2 · Recognition | Enrol one participant at a time and compare the digit on a return visit. | Three enrolments in the final presentation at 01:55 |
+| 3 · Hashing | Read both displays during the same match. | K210 status and matrix output from 02:34 |
+
+On 8 December, the four open tasks comprised one display check, two recognition checks and one hashing check. Testing them in sequence on the assembled vehicle closed all four on 9 December. The next iteration would include a mounted display check at the first sprint review.
