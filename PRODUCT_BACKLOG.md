@@ -1,6 +1,6 @@
 # Product Backlog and Acceptance Criteria
 
-The classroom demo must show how a camera-based decision drives the LED matrix on a physical micro:bit mini-car. Each acceptance item below is currently open for final verification.
+The classroom demo connects a camera decision to a physical LED digit. The table records the original acceptance criteria. The review below distinguishes the four delivered functions from additional checks that still need evidence.
 
 | ID | Priority | User story | Acceptance evidence |
 | --- | --- | --- | --- |
@@ -11,6 +11,15 @@ The classroom demo must show how a camera-based decision drives the LED matrix o
 
 ## Release evidence
 
-The technical report records the actual Scrum process, implementation, code and Git history. The five-minute video shows the physical setup, live display, recognition and Python output. Link the GitHub repository and shared video from the report. Follow the assignment's English-language submission requirement.
+The vehicle review on 9 December 2026 confirmed all four core demonstrations. The video lasts 4 minutes 33 seconds. The six implementation tasks are counted separately from the four demonstrations.
+
+| Story | Evidence and limits |
+| --- | --- |
+| R1 | The assembled vehicle produced a live image. The computer was used for a separate USB bench check. |
+| R2 | A cycled through three upright digits after a 180-degree pattern correction. B restored camera control. Bench acknowledgements and clearing were recorded. A repeatable reconnect trial remains open. |
+| R3 | Three session slots produced digits 1 to 3. Multiple-face handling is implemented. A controlled trial with unfamiliar participants and varied lighting remains open. |
+| R4 | The K210 reported SHA-256 OK after three matching frames. Only a slot and status travel over UART. The README photograph includes a face on the display, so the original restriction on publishing face images was not met. The capture and publication of demonstration media require separate review. |
+
+Assembly and manual digits came first because a known display result isolates wiring and orientation faults. Recognition then supplied the slot required by the final hashing step. The last four tasks closed together when the vehicle was available for acceptance checks. In a repeat sprint I would schedule a short board check at each review.
 
 The privacy safeguards in R3 and R4 are project acceptance choices. The assignment requires distinct face-to-number behavior and face hashing.
