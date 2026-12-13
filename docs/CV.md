@@ -1,8 +1,12 @@
+<img align="right" src="images/yin-mingjun.png" alt="Yin Mingjun" width="120" height="160">
+
 # Yin Mingjun
 
 **IoT engineering student · Embedded systems and integration testing**
 
-[GitHub](https://github.com/whcmy) · [Engineering portfolio](Portfolio.md) · yinwhcmy@gmail.com
+[GitHub](https://github.com/whcmy) · [Engineering portfolio](Portfolio.md) · [yinwhcmy@gmail.com](mailto:yinwhcmy@gmail.com)
+
+<br clear="right">
 
 ## Education
 
